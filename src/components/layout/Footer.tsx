@@ -103,6 +103,7 @@ export function Footer() {
         <div className="pt-8 border-t border-primary-900 flex flex-col md:flex-row items-center justify-between gap-4 text-primary-300 text-sm">
            <div className="flex flex-col gap-1 items-center md:items-start">
              <p>&copy; {currentYear} Resilient Villages Zimbabwe. All rights reserved.</p>
+             <p className="text-primary-200 text-xs">Resilient Villages Zimbabwe is a registered PVO No. 74/20</p>
            </div>
            <div className="flex items-center gap-6">
               <Link to="/policies" className="hover:text-white transition-colors flex items-center gap-1">
